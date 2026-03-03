@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+:root {
+  --font-ui: 'Manrope', 'Noto Sans KR', sans-serif;
+  --font-display: 'Syne', 'Manrope', sans-serif;
+  --ink: #14151b;
+  --hotpink: #d2499e;
+  --mint: #8fd7cf;
+  font-family: var(--font-ui);
+  line-height: 1.35;
+  font-weight: 500;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(1200px 500px at 80% -5%, #ece8ef 0%, transparent 50%),
+    radial-gradient(900px 460px at -5% 0%, #f3ecef 0%, transparent 42%),
+    #efeff0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
